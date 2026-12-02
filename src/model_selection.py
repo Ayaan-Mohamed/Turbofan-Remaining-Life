@@ -35,6 +35,7 @@ def train_and_eval(model, X, y, groups):
     
     return
 
+
 def optimize_f2(model, X, y, groups, param_grid):
 
     from sklearn.model_selection import GroupKFold
@@ -66,7 +67,11 @@ def optimize_f2(model, X, y, groups, param_grid):
     print("Winning f2 score  ", grid.best_score_)
     print("Spread (std):     ", grid.cv_results_['std_test_score'][grid.best_index_])
 
-    return
+    return grid.best_estimator_
+
+
+
+
 
 
 
