@@ -38,6 +38,8 @@ All models were tuned by grid search with 5-fold GroupKFold, optimizing F2.
 
 There was a three-way tie between Logistic Regression, the Support Vector Classifier (SVC), and the Histogram Gradient Boosting Classifier. The differences between their scores were smaller than the fold-to-fold spread, so they were effectively tied. However, the SVC took significantly longer to tune than the other two, making Logistic Regression and Histogram Gradient Boosting the winning options. Histogram Gradient Boosting was carried forward as the final model.
 
+Results were produced with scikit-learn 1.8.0 and NumPy 2.4.5, pinned in `requirements.txt` so they reproduce exactly.
+
 ## Test Set Results
 The final Histogram Gradient Boosting model was retrained on all 100 training engines and scored once on NASA's held-out test set (`test_FD001.txt`). No tuning was done after seeing these results.
 
