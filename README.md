@@ -30,11 +30,11 @@ All models were tuned by grid search with 5-fold GroupKFold, optimizing F2.
 
 | Model                                  | F2 score | Spread (std) | Tuning time |
 |----------------------------------------|----------|--------------|-------------|
-| Logistic Regression                    | 0.8923   | 0.0103       | 45.6s       |
-| K-Nearest Neighbors                    | 0.8449   | 0.0332       | 10.9s       |
-| Support Vector Classifier (radial)     | 0.8978   | 0.0129       | 15m 50.6s   |
-| Random Forest Classifier               | 0.8730   | 0.0238       | 5m 26.3s    |
-| Histogram Gradient Boosting Classifier | 0.895    | 0.0185       | 1m 24.6s    |
+| Logistic Regression                    | 0.8918   | 0.0118       | 44.1s       |
+| K-Nearest Neighbors                    | 0.8445   | 0.0300       | 13.3s       |
+| Support Vector Classifier (radial)     | 0.8971   | 0.0147       | 30m 11.3s   |
+| Random Forest Classifier               | 0.8758   | 0.0221       | 9m 32.7s    |
+| Histogram Gradient Boosting Classifier | 0.8950   | 0.0162       | 5m 25.4s    |
 
 There was a three-way tie between Logistic Regression, the Support Vector Classifier (SVC), and the Histogram Gradient Boosting Classifier. The differences between their scores were smaller than the fold-to-fold spread, so they were effectively tied. However, the SVC took significantly longer to tune than the other two, making Logistic Regression and Histogram Gradient Boosting the winning options. Histogram Gradient Boosting was carried forward as the final model.
 
